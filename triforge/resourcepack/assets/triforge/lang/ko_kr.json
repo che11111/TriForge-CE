@@ -1,0 +1,14 @@
+{
+  "pack.triforge.description": "팩셀 | 도끼, 곡괭이, 삽",
+  "category.triforge.tools": "팩셀",
+  "item.triforge.wooden_paxel": "나무 팩셀",
+  "item.triforge.stone_paxel": "돌 팩셀",
+  "item.triforge.copper_paxel": "구리 팩셀",
+  "item.triforge.iron_paxel": "철 팩셀",
+  "item.triforge.golden_paxel": "금 팩셀",
+  "item.triforge.diamond_paxel": "다이아몬드 팩셀",
+  "item.triforge.netherite_paxel": "네더라이트 팩셀",
+  "lore.triforge.chop": "벌목",
+  "lore.triforge.mine": "채광",
+  "lore.triforge.dig": "땅 파기"
+}

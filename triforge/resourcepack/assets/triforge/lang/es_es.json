@@ -1,0 +1,14 @@
+{
+  "pack.triforge.description": "Paxeles | Hacha, pico y pala",
+  "category.triforge.tools": "Paxeles",
+  "item.triforge.wooden_paxel": "Paxel de madera",
+  "item.triforge.stone_paxel": "Paxel de piedra",
+  "item.triforge.copper_paxel": "Paxel de cobre",
+  "item.triforge.iron_paxel": "Paxel de hierro",
+  "item.triforge.golden_paxel": "Paxel de oro",
+  "item.triforge.diamond_paxel": "Paxel de diamante",
+  "item.triforge.netherite_paxel": "Paxel de netherita",
+  "lore.triforge.chop": "Talar",
+  "lore.triforge.mine": "Minar",
+  "lore.triforge.dig": "Cavar"
+}

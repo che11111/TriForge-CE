@@ -1,0 +1,14 @@
+{
+  "pack.triforge.description": "Paxels | Axe, Pickaxe, Shovel",
+  "category.triforge.tools": "Paxels",
+  "item.triforge.wooden_paxel": "Wooden Paxel",
+  "item.triforge.stone_paxel": "Stone Paxel",
+  "item.triforge.copper_paxel": "Copper Paxel",
+  "item.triforge.iron_paxel": "Iron Paxel",
+  "item.triforge.golden_paxel": "Golden Paxel",
+  "item.triforge.diamond_paxel": "Diamond Paxel",
+  "item.triforge.netherite_paxel": "Netherite Paxel",
+  "lore.triforge.chop": "Chop",
+  "lore.triforge.mine": "Mine",
+  "lore.triforge.dig": "Dig"
+}

@@ -1,0 +1,14 @@
+{
+  "pack.triforge.description": "Паксели | Топор, кирка и лопата",
+  "category.triforge.tools": "Паксели",
+  "item.triforge.wooden_paxel": "Деревянный паксель",
+  "item.triforge.stone_paxel": "Каменный паксель",
+  "item.triforge.copper_paxel": "Медный паксель",
+  "item.triforge.iron_paxel": "Железный паксель",
+  "item.triforge.golden_paxel": "Золотой паксель",
+  "item.triforge.diamond_paxel": "Алмазный паксель",
+  "item.triforge.netherite_paxel": "Незеритовый паксель",
+  "lore.triforge.chop": "Рубка леса",
+  "lore.triforge.mine": "Добыча руды",
+  "lore.triforge.dig": "Копание"
+}

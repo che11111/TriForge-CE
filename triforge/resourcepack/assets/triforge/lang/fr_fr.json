@@ -1,0 +1,14 @@
+{
+  "pack.triforge.description": "Paxels | Hache, pioche et pelle",
+  "category.triforge.tools": "Paxels",
+  "item.triforge.wooden_paxel": "Paxel en bois",
+  "item.triforge.stone_paxel": "Paxel en pierre",
+  "item.triforge.copper_paxel": "Paxel en cuivre",
+  "item.triforge.iron_paxel": "Paxel en fer",
+  "item.triforge.golden_paxel": "Paxel en or",
+  "item.triforge.diamond_paxel": "Paxel en diamant",
+  "item.triforge.netherite_paxel": "Paxel en Netherite",
+  "lore.triforge.chop": "Couper du bois",
+  "lore.triforge.mine": "Miner",
+  "lore.triforge.dig": "Creuser"
+}

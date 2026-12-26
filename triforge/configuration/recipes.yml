@@ -1,0 +1,147 @@
+# 工作台合成只接受满耐久工具，且不继承附魔与自定义名称。
+recipes:
+  triforge:wooden_paxel:
+    type: shapeless
+    category: equipment
+    ingredients:
+      - item: minecraft:wooden_axe
+        predicate:
+          - type: exact
+            component: minecraft:damage
+            value: 0
+      - item: minecraft:wooden_pickaxe
+        predicate:
+          - type: exact
+            component: minecraft:damage
+            value: 0
+      - item: minecraft:wooden_shovel
+        predicate:
+          - type: exact
+            component: minecraft:damage
+            value: 0
+    result:
+      id: triforge:wooden_paxel
+      count: 1
+  triforge:stone_paxel:
+    type: shapeless
+    category: equipment
+    ingredients:
+      - item: minecraft:stone_axe
+        predicate:
+          - type: exact
+            component: minecraft:damage
+            value: 0
+      - item: minecraft:stone_pickaxe
+        predicate:
+          - type: exact
+            component: minecraft:damage
+            value: 0
+      - item: minecraft:stone_shovel
+        predicate:
+          - type: exact
+            component: minecraft:damage
+            value: 0
+    result:
+      id: triforge:stone_paxel
+      count: 1
+  triforge:copper_paxel:
+    type: shapeless
+    category: equipment
+    ingredients:
+      - item: minecraft:copper_axe
+        predicate:
+          - type: exact
+            component: minecraft:damage
+            value: 0
+      - item: minecraft:copper_pickaxe
+        predicate:
+          - type: exact
+            component: minecraft:damage
+            value: 0
+      - item: minecraft:copper_shovel
+        predicate:
+          - type: exact
+            component: minecraft:damage
+            value: 0
+    result:
+      id: triforge:copper_paxel
+      count: 1
+  triforge:iron_paxel:
+    type: shapeless
+    category: equipment
+    ingredients:
+      - item: minecraft:iron_axe
+        predicate:
+          - type: exact
+            component: minecraft:damage
+            value: 0
+      - item: minecraft:iron_pickaxe
+        predicate:
+          - type: exact
+            component: minecraft:damage
+            value: 0
+      - item: minecraft:iron_shovel
+        predicate:
+          - type: exact
+            component: minecraft:damage
+            value: 0
+    result:
+      id: triforge:iron_paxel
+      count: 1
+  triforge:golden_paxel:
+    type: shapeless
+    category: equipment
+    ingredients:
+      - item: minecraft:golden_axe
+        predicate:
+          - type: exact
+            component: minecraft:damage
+            value: 0
+      - item: minecraft:golden_pickaxe
+        predicate:
+          - type: exact
+            component: minecraft:damage
+            value: 0
+      - item: minecraft:golden_shovel
+        predicate:
+          - type: exact
+            component: minecraft:damage
+            value: 0
+    result:
+      id: triforge:golden_paxel
+      count: 1
+  triforge:diamond_paxel:
+    type: shapeless
+    category: equipment
+    ingredients:
+      - item: minecraft:diamond_axe
+        predicate:
+          - type: exact
+            component: minecraft:damage
+            value: 0
+      - item: minecraft:diamond_pickaxe
+        predicate:
+          - type: exact
+            component: minecraft:damage
+            value: 0
+      - item: minecraft:diamond_shovel
+        predicate:
+          - type: exact
+            component: minecraft:damage
+            value: 0
+    result:
+      id: triforge:diamond_paxel
+      count: 1
+  triforge:netherite_paxel:
+    type: smithing_transform
+    template_type: minecraft:netherite_upgrade_smithing_template
+    base: triforge:diamond_paxel
+    addition: minecraft:netherite_ingot
+    # 保留原工具的附魔、改名、已损耗耐久和铁砧费用，其他属性使用下界合金三用镐的配置。
+    merge_components: false
+    transform_processors:
+      - type: keep_components
+        components: [minecraft:enchantments, minecraft:custom_name, minecraft:damage, minecraft:repair_cost]
+    result:
+      id: triforge:netherite_paxel
+      count: 1

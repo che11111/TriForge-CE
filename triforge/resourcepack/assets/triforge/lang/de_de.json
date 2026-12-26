@@ -1,0 +1,14 @@
+{
+  "pack.triforge.description": "Paxel | Axt, Spitzhacke und Schaufel",
+  "category.triforge.tools": "Paxel",
+  "item.triforge.wooden_paxel": "Holz-Paxel",
+  "item.triforge.stone_paxel": "Stein-Paxel",
+  "item.triforge.copper_paxel": "Kupfer-Paxel",
+  "item.triforge.iron_paxel": "Eisen-Paxel",
+  "item.triforge.golden_paxel": "Gold-Paxel",
+  "item.triforge.diamond_paxel": "Diamant-Paxel",
+  "item.triforge.netherite_paxel": "Netherit-Paxel",
+  "lore.triforge.chop": "Holzfällen",
+  "lore.triforge.mine": "Bergbau",
+  "lore.triforge.dig": "Graben"
+}

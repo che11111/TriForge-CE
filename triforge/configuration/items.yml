@@ -1,0 +1,205 @@
+# 三用镐 · 伤害、维修材料和附魔种类沿用同级铲。
+items:
+  triforge:wooden_paxel:
+    material: wooden_shovel
+    model:
+      type: minecraft:model
+      path: triforge:item/wooden_paxel
+    settings:
+      tags: [minecraft:axes, minecraft:pickaxes, minecraft:shovels, triforge:paxels]
+    data:
+      item_name: "<!i><#F6C486><lang:item.triforge.wooden_paxel>"
+      lore:
+        - "<!i><gray><lang:lore.triforge.chop>  <dark_gray>·  <gray><lang:lore.triforge.mine>  <dark_gray>·  <gray><lang:lore.triforge.dig>"
+      max_damage: 177
+      components:
+        minecraft:block_transformer: minecraft:axe
+        minecraft:tool:
+          default_mining_speed: 1.0
+          damage_per_block: 1
+          rules:
+            - blocks: '#minecraft:incorrect_for_wooden_tool'
+              correct_for_drops: false
+            - blocks: '#minecraft:mineable/pickaxe'
+              speed: 2.0
+              correct_for_drops: true
+            - blocks: '#minecraft:mineable/axe'
+              speed: 2.0
+              correct_for_drops: true
+            - blocks: '#minecraft:mineable/shovel'
+              speed: 2.0
+              correct_for_drops: true
+  triforge:stone_paxel:
+    material: stone_shovel
+    model:
+      type: minecraft:model
+      path: triforge:item/stone_paxel
+    settings:
+      tags: [minecraft:axes, minecraft:pickaxes, minecraft:shovels, triforge:paxels]
+    data:
+      item_name: "<!i><#CCD3DF><lang:item.triforge.stone_paxel>"
+      lore:
+        - "<!i><gray><lang:lore.triforge.chop>  <dark_gray>·  <gray><lang:lore.triforge.mine>  <dark_gray>·  <gray><lang:lore.triforge.dig>"
+      max_damage: 393
+      components:
+        minecraft:block_transformer: minecraft:axe
+        minecraft:tool:
+          default_mining_speed: 1.0
+          damage_per_block: 1
+          rules:
+            - blocks: '#minecraft:incorrect_for_stone_tool'
+              correct_for_drops: false
+            - blocks: '#minecraft:mineable/pickaxe'
+              speed: 4.0
+              correct_for_drops: true
+            - blocks: '#minecraft:mineable/axe'
+              speed: 4.0
+              correct_for_drops: true
+            - blocks: '#minecraft:mineable/shovel'
+              speed: 4.0
+              correct_for_drops: true
+  triforge:copper_paxel:
+    material: copper_shovel
+    model:
+      type: minecraft:model
+      path: triforge:item/copper_paxel
+    settings:
+      tags: [minecraft:axes, minecraft:pickaxes, minecraft:shovels, triforge:paxels]
+    data:
+      item_name: "<!i><#FFA373><lang:item.triforge.copper_paxel>"
+      lore:
+        - "<!i><gray><lang:lore.triforge.chop>  <dark_gray>·  <gray><lang:lore.triforge.mine>  <dark_gray>·  <gray><lang:lore.triforge.dig>"
+      max_damage: 570
+      components:
+        minecraft:block_transformer: minecraft:axe
+        minecraft:tool:
+          default_mining_speed: 1.0
+          damage_per_block: 1
+          rules:
+            - blocks: '#minecraft:incorrect_for_copper_tool'
+              correct_for_drops: false
+            - blocks: '#minecraft:mineable/pickaxe'
+              speed: 5.0
+              correct_for_drops: true
+            - blocks: '#minecraft:mineable/axe'
+              speed: 5.0
+              correct_for_drops: true
+            - blocks: '#minecraft:mineable/shovel'
+              speed: 5.0
+              correct_for_drops: true
+  triforge:iron_paxel:
+    material: iron_shovel
+    model:
+      type: minecraft:model
+      path: triforge:item/iron_paxel
+    settings:
+      tags: [minecraft:axes, minecraft:pickaxes, minecraft:shovels, triforge:paxels]
+    data:
+      item_name: "<!i><#F3FBFF><lang:item.triforge.iron_paxel>"
+      lore:
+        - "<!i><gray><lang:lore.triforge.chop>  <dark_gray>·  <gray><lang:lore.triforge.mine>  <dark_gray>·  <gray><lang:lore.triforge.dig>"
+      max_damage: 750
+      components:
+        minecraft:block_transformer: minecraft:axe
+        minecraft:tool:
+          default_mining_speed: 1.0
+          damage_per_block: 1
+          rules:
+            - blocks: '#minecraft:incorrect_for_iron_tool'
+              correct_for_drops: false
+            - blocks: '#minecraft:mineable/pickaxe'
+              speed: 6.0
+              correct_for_drops: true
+            - blocks: '#minecraft:mineable/axe'
+              speed: 6.0
+              correct_for_drops: true
+            - blocks: '#minecraft:mineable/shovel'
+              speed: 6.0
+              correct_for_drops: true
+  triforge:golden_paxel:
+    material: golden_shovel
+    model:
+      type: minecraft:model
+      path: triforge:item/golden_paxel
+    settings:
+      tags: [minecraft:axes, minecraft:pickaxes, minecraft:shovels, triforge:paxels]
+    data:
+      item_name: "<!i><#FFDA58><lang:item.triforge.golden_paxel>"
+      lore:
+        - "<!i><gray><lang:lore.triforge.chop>  <dark_gray>·  <gray><lang:lore.triforge.mine>  <dark_gray>·  <gray><lang:lore.triforge.dig>"
+      max_damage: 96
+      components:
+        minecraft:block_transformer: minecraft:axe
+        minecraft:tool:
+          default_mining_speed: 1.0
+          damage_per_block: 1
+          rules:
+            - blocks: '#minecraft:incorrect_for_gold_tool'
+              correct_for_drops: false
+            - blocks: '#minecraft:mineable/pickaxe'
+              speed: 12.0
+              correct_for_drops: true
+            - blocks: '#minecraft:mineable/axe'
+              speed: 12.0
+              correct_for_drops: true
+            - blocks: '#minecraft:mineable/shovel'
+              speed: 12.0
+              correct_for_drops: true
+  triforge:diamond_paxel:
+    material: diamond_shovel
+    model:
+      type: minecraft:model
+      path: triforge:item/diamond_paxel
+    settings:
+      tags: [minecraft:axes, minecraft:pickaxes, minecraft:shovels, triforge:paxels]
+    data:
+      item_name: "<!i><#50F5E1><lang:item.triforge.diamond_paxel>"
+      lore:
+        - "<!i><gray><lang:lore.triforge.chop>  <dark_gray>·  <gray><lang:lore.triforge.mine>  <dark_gray>·  <gray><lang:lore.triforge.dig>"
+      max_damage: 4683
+      components:
+        minecraft:block_transformer: minecraft:axe
+        minecraft:tool:
+          default_mining_speed: 1.0
+          damage_per_block: 1
+          rules:
+            - blocks: '#minecraft:incorrect_for_diamond_tool'
+              correct_for_drops: false
+            - blocks: '#minecraft:mineable/pickaxe'
+              speed: 8.0
+              correct_for_drops: true
+            - blocks: '#minecraft:mineable/axe'
+              speed: 8.0
+              correct_for_drops: true
+            - blocks: '#minecraft:mineable/shovel'
+              speed: 8.0
+              correct_for_drops: true
+  triforge:netherite_paxel:
+    material: netherite_shovel
+    model:
+      type: minecraft:model
+      path: triforge:item/netherite_paxel
+    settings:
+      tags: [minecraft:axes, minecraft:pickaxes, minecraft:shovels, triforge:paxels]
+    data:
+      item_name: "<!i><#D6B4EE><lang:item.triforge.netherite_paxel>"
+      lore:
+        - "<!i><gray><lang:lore.triforge.chop>  <dark_gray>·  <gray><lang:lore.triforge.mine>  <dark_gray>·  <gray><lang:lore.triforge.dig>"
+      max_damage: 6093
+      components:
+        minecraft:block_transformer: minecraft:axe
+        minecraft:tool:
+          default_mining_speed: 1.0
+          damage_per_block: 1
+          rules:
+            - blocks: '#minecraft:incorrect_for_netherite_tool'
+              correct_for_drops: false
+            - blocks: '#minecraft:mineable/pickaxe'
+              speed: 9.0
+              correct_for_drops: true
+            - blocks: '#minecraft:mineable/axe'
+              speed: 9.0
+              correct_for_drops: true
+            - blocks: '#minecraft:mineable/shovel'
+              speed: 9.0
+              correct_for_drops: true

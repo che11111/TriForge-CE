@@ -1,0 +1,14 @@
+{
+  "pack.triforge.description": "三用鎬 | 斧、鎬、鏟",
+  "category.triforge.tools": "三用鎬",
+  "item.triforge.wooden_paxel": "木製三用鎬",
+  "item.triforge.stone_paxel": "石製三用鎬",
+  "item.triforge.copper_paxel": "銅製三用鎬",
+  "item.triforge.iron_paxel": "鐵製三用鎬",
+  "item.triforge.golden_paxel": "金製三用鎬",
+  "item.triforge.diamond_paxel": "鑽石三用鎬",
+  "item.triforge.netherite_paxel": "獄髓三用鎬",
+  "lore.triforge.chop": "伐木",
+  "lore.triforge.mine": "採礦",
+  "lore.triforge.dig": "挖土"
+}

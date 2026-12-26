@@ -1,0 +1,12 @@
+categories:
+  triforge:tools:
+    name: "<!i><#F4C26C><lang:category.triforge.tools>"
+    icon: triforge:diamond_paxel
+    list:
+      - triforge:wooden_paxel
+      - triforge:stone_paxel
+      - triforge:copper_paxel
+      - triforge:iron_paxel
+      - triforge:golden_paxel
+      - triforge:diamond_paxel
+      - triforge:netherite_paxel

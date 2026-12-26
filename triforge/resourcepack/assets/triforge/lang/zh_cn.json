@@ -1,0 +1,14 @@
+{
+  "pack.triforge.description": "三用镐 | 斧、镐、铲",
+  "category.triforge.tools": "三用镐",
+  "item.triforge.wooden_paxel": "木制三用镐",
+  "item.triforge.stone_paxel": "石制三用镐",
+  "item.triforge.copper_paxel": "铜制三用镐",
+  "item.triforge.iron_paxel": "铁制三用镐",
+  "item.triforge.golden_paxel": "金制三用镐",
+  "item.triforge.diamond_paxel": "钻石三用镐",
+  "item.triforge.netherite_paxel": "下界合金三用镐",
+  "lore.triforge.chop": "伐木",
+  "lore.triforge.mine": "采矿",
+  "lore.triforge.dig": "掘土"
+}
